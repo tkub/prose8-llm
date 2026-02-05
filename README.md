@@ -157,7 +157,7 @@
 
 ## ファイル形式
 
-CSV（UTF-8 with BOM）。BOM付きUTF-8を採用しているため、Microsoft Excelで直接開いた際にも日本語・中国語が正しく表示されます。
+CSV（UTF-8 with BOM）。BOM付きUTF-8を採用しているため、Microsoft Excelで直接開くことができますが、プログラム等で処理する場合には、BOM付きであることに留意してください。
 
 ## 利用上の注意
 
